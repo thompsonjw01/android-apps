@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RegistrationApp</string>
+
+    <string-array name="event_types">
+        <item>Workshop</item>
+        <item>Seminar</item>
+        <item>Flock Together</item>
+        <item>Hackathon</item>
+    </string-array>
+
+</resources>

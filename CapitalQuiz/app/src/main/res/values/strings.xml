@@ -1,0 +1,15 @@
+<resources>
+    <string name="ques_il">Springfield is the capital of Illinois</string>
+    <string name="ques_ny">New York City is the capital of New York</string>
+    <string name="ques_ca">San Francisco is the capital of California</string>
+    <string name="ques_tx">Houston is the capital of Texas</string>
+    <string name="ques_wa">Olympia is the capital of Washington State</string>
+    <string name="next_button">Next</string>
+    <string name="correct">Correct!</string>
+    <string name="incorrect">Incorrect!</string>
+    <string name="true_button">True</string>
+    <string name="false_button">False</string>
+    <string name="app_name">CapitalQuiz</string>
+    <string name="question">Springfield is the capital of Illinois</string>
+</resources>
+
